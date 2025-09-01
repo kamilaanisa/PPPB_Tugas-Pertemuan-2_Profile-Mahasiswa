@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Profil Mahasiswa</string>
+    <string name="student_name">Kamila Anisa</string>
+    <string name="nim">24/535633/SV/24276</string>
+    <string name="asal_daerah">Palembang, Sumatra Selatan</string>
+    <string name="program_studi">Teknologi Rekayasa Perangkat Lunak</string>
+    <string name="website">www.linkedin.com/in/kamilaanisa</string>
+    <string name="hobi">Baca Novel</string>
+    <string name="quote">"The scary news is you're on your own now, but the cool news is you're on your own now"</string>
+    <string name="info_pribadi">Informasi Pribadi</string>
+    <string name="info_akademik">Informasi Akademik</string>
+    <string name="info_lainnya">Informasi Lainnya</string>
+</resources>
